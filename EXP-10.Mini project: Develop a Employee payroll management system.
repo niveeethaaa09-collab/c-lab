@@ -168,3 +168,37 @@ int main()
     printf("\nThank you! Goodbye.\n");
     return 0;
 }
+OUTPUT:
+===== EMPLOYEE PAYROLL MANAGEMENT SYSTEM =====
+1. Add Employee
+2. Display All Employees
+3. Search Employee
+4. Delete Employee
+5. Show Highest Paid Employee
+6. Save and Exit
+Enter your choice: 1
+
+Enter Employee ID: 101
+Enter Employee Name: Arun
+Enter Monthly Salary: 25000
+Employee added successfully!
+
+Enter your choice: 1
+Enter Employee ID: 102
+Enter Employee Name: Priya
+Enter Monthly Salary: 30000
+Employee added successfully!
+
+Enter your choice: 2
+
+ID         Name            Salary
+101        Arun            Rs.25000.00
+102        Priya           Rs.30000.00
+
+Enter your choice: 5
+Highest Paid Employee: Priya (ID: 102)
+Monthly Salary: Rs.30000.00
+
+Enter your choice: 6
+Records saved to employees.txt
+Thank you! Goodbye.
